@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文金融学术写作润色"
+  short_description: "润色金融报告，核对数据、公式、引证、口径和作者判断，保留 Word 格式"
+  default_prompt: "请用 $finance-polish-zh 润色这份中文金融报告，保留数据、财务口径和引证，减少防御性表达，并复核改动段落的数字与结论。"
